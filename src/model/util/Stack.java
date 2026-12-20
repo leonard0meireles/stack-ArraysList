@@ -81,7 +81,7 @@ public class Stack<T> {
         this.setList(new ArrayList<>());
     }
 
-    public List<T> getList() {
+    private List<T> getList() {
         return list;
     }
 
