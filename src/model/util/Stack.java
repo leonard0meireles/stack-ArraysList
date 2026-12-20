@@ -30,6 +30,10 @@ public class Stack<T> {
         return list;
     }
 
+    public int count(){
+        return this.list.size();
+    }
+
     private void setList(List<T> list) {
         this.list = list;
     }
