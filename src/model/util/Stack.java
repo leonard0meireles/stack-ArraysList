@@ -14,6 +14,10 @@ public class Stack<T> {
         this.list.add(item);
     }
 
+    public boolean isEmpty(){
+        return this.list.isEmpty();
+    }
+
     public List<T> getList() {
         return list;
     }
