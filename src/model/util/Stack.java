@@ -1,0 +1,22 @@
+package model.util;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Stack<T> {
+    private List<T> list;
+
+    public Stack(){
+        this.list = new ArrayList<T>();
+    }
+
+    public List<T> getList() {
+        return list;
+    }
+
+    private void setList(List<T> list) {
+        this.list = list;
+    }
+
+    
+}
