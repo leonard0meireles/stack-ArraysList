@@ -10,6 +10,10 @@ public class Stack<T> {
         this.list = new ArrayList<T>();
     }
 
+    public void push(T item){
+        this.list.add(item);
+    }
+
     public List<T> getList() {
         return list;
     }
