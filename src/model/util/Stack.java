@@ -19,7 +19,7 @@ public class Stack<T> {
         if(this.isEmpty()){
             throw new EmptyStackException();
         }
-        return this.list.get(this.list.size() - 1);
+        return this.list.remove(this.list.size() - 1);
     }
 
     public boolean isEmpty(){
