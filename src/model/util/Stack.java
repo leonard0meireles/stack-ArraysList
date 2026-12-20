@@ -1,6 +1,7 @@
 package model.util;
 
 import java.util.ArrayList;
+import java.util.EmptyStackException;
 import java.util.List;
 
 public class Stack<T> {
@@ -12,6 +13,13 @@ public class Stack<T> {
 
     public void push(T item){
         this.list.add(item);
+    }
+
+    public T pop(){
+        if(this.isEmpty()){
+            throw new EmptyStackException();
+        }
+        return this.list.get(this.list.size() - 1);
     }
 
     public boolean isEmpty(){
