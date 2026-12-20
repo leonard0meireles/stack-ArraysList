@@ -1,6 +1,25 @@
 package application;
+
+import model.util.Stack;
+
 public class Main {
-    public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+    public static void main(String[] args){
+        
+        Stack<String> stack = new Stack<>();
+        System.out.println("Is stack is empty? " + stack.isEmpty());
+        System.out.println("Stack count: " + stack.count());
+        //System.out.println("First element on the stack: " + stack.peek()); # Throws EmptyStackException correctly
+
+        stack.push("Maria");
+        stack.push("João");
+        stack.push("Ana");
+
+        System.out.println("\nFirst element on the stack: " + stack.peek());
+        System.out.println("Is stack is empty? " + stack.isEmpty());
+        System.out.println("Stack count: " + stack.count() + "\n");
+        while (!stack.isEmpty()) {
+            String item = stack.pop();
+            System.out.println(item);
+        }
     }
 }
