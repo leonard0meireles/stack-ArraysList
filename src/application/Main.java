@@ -21,5 +21,9 @@ public class Main {
             String item = stack.pop();
             System.out.println(item);
         }
+
+        stack.clear();
+        System.out.println("\nIs stack is empty? " + stack.isEmpty());
+        System.out.println("Stack count: " + stack.count());
     }
 }
