@@ -22,6 +22,13 @@ public class Stack<T> {
         return this.list.remove(this.list.size() - 1);
     }
 
+    public T peek(){
+        if(this.isEmpty()){
+            throw new EmptyStackException();
+        }
+        return this.list.get(this.list.size() - 1);
+    }
+    
     public boolean isEmpty(){
         return this.list.isEmpty();
     }
