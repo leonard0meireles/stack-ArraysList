@@ -37,6 +37,10 @@ public class Stack<T> {
         return this.list.size();
     }
 
+    public void clear(){
+        this.setList(new ArrayList<>());
+    }
+
     public List<T> getList() {
         return list;
     }
