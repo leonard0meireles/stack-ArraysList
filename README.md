@@ -1,6 +1,6 @@
 <p align="right"><a href="\README_pt-br.md">Leia em Português</a></p>
 
-# Stack with ArraysLists
+# Stack with ArraysList
 
 Implementation of Stacks from zero with `java.util.ArraysList` as a practice of Data Structures in Java.
 
