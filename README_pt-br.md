@@ -2,7 +2,7 @@
 
 # Pilha com ArraysLists
 
-Implementação das pilhas (_Stacks_) do zero com `java.util.ArraysLists` como prática de Estruturas de Dados (_Data Structures_) na liguagem de programação Java.
+Implementação das pilhas (_Stacks_) do zero com `java.util.ArraysList` como prática de Estruturas de Dados (_Data Structures_) na liguagem de programação Java.
 
 ## Tecnologias
 

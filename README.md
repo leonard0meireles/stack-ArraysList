@@ -2,7 +2,7 @@
 
 # Stack with ArraysLists
 
-Implementation of Stacks from zero with `java.util.ArraysLists` as a practice of Data Structures in Java.
+Implementation of Stacks from zero with `java.util.ArraysList` as a practice of Data Structures in Java.
 
 ## Technologies
 
